@@ -82,7 +82,9 @@ export interface SaleFormSchemaOptions {
   editingNewAddress: boolean;
 }
 
-export function saleFormSchema(options: SaleFormSchemaOptions): z.ZodType<SaleFormValues> {
+export function saleFormSchema(
+  options: SaleFormSchemaOptions,
+): z.ZodType<SaleFormValues, SaleFormValues> {
   if (options.mode !== "create") return saleFormBaseSchema;
 
   return saleFormBaseSchema
