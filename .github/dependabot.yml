@@ -6,7 +6,7 @@ updates:
       interval: monthly
     cooldown:
       default-days: 7
-    open-pull-requests-limit: 3
+    open-pull-requests-limit: 5
     groups:
       nestjs:
         patterns: ["@nestjs/*"]
@@ -14,6 +14,7 @@ updates:
         patterns: ["prisma", "@prisma/*"]
       npm:
         patterns: ["*"]
+        update-types: [minor, patch]
     # Stay on Node 22 LTS: @types/node majors track newer Node releases.
     ignore:
       - dependency-name: "@types/node"
