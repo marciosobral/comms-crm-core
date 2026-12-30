@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "1.9.4",
-    "turbo": "2.9.14",
+    "turbo": "2.11.17",
     "typescript": "5.9.3"
   },
   "packageManager": "pnpm@10.2.0",
