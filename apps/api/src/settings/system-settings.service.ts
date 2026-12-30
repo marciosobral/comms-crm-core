@@ -8,7 +8,7 @@ import { z } from "zod";
 
 export const UPLOAD_MAX_MB_LIMIT = 500;
 
-const SETTING_SCHEMAS: Record<string, z.ZodTypeAny> = {
+const SETTING_SCHEMAS: Record<string, z.ZodType<number | number[]>> = {
   DUE_NOTIFICATION_DAYS: z.array(z.number().int().min(0).max(28)),
   UPLOAD_MAX_MB: z.number().int().min(1).max(UPLOAD_MAX_MB_LIMIT),
 };
