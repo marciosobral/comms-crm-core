@@ -46,7 +46,7 @@
     "zod": "^4.6.6"
   },
   "devDependencies": {
-    "@biomejs/biome": "1.9.4",
+    "@biomejs/biome": "2.6.12",
     "@nestjs/cli": "12.1.0",
     "@nestjs/schematics": "12.1.0",
     "@types/express": "5.0.6",
