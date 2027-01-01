@@ -18,11 +18,11 @@
     "@comms-crm-core/validation": "workspace:*",
     "@hookform/resolvers": "^5.9.1",
     "@tanstack/react-query": "^5.108.9",
-    "@tanstack/react-router": "1.171.0",
-    "@tanstack/react-start": "1.170.1",
+    "@tanstack/react-router": "1.172.1",
+    "@tanstack/react-start": "1.170.3",
     "clsx": "2.1.1",
-    "lucide-react": "^1.95.0",
-    "nitro": "3.0.260903-beta",
+    "lucide-react": "^1.96.0",
+    "nitro": "3.0.26122300",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-hook-form": "^7.94.0",
@@ -38,7 +38,7 @@
     "@vitejs/plugin-react": "6.4.0",
     "tailwindcss": "4.3.5",
     "typescript": "5.9.3",
-    "vite": "8.4.5",
+    "vite": "8.4.6",
     "vitest": "^4.1.12"
   }
 }
